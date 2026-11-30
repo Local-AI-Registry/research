@@ -29,7 +29,57 @@
         "Healthcare",
         "Hotels"
       ],
-      "data_url": "why-ai-chooses-one-business-over-another/data/why-ai-chooses-one-business-over-another-data.csv"
+      "data_url": "why-ai-chooses-one-business-over-another/data/why-ai-chooses-one-business-over-another-data.csv",
+      "video": {
+        "youtube": "https://youtu.be/Y7pcnCdG_3c",
+        "length": "1:59",
+        "uploaded": "2026-11-30",
+        "title": "Why Does AI Choose One Business Over Another? | AEO Research",
+        "description": "Why does AI choose one business over another? In controlled experiments, star rating and price moved AI picks the most. A 4.7 rather than a 3.9 star rating raised the chance that AI models picked a family doctor by 31.4 percentage points and a hotel by 31.6 points.",
+        "chapters": [
+          {
+            "time": "0:00",
+            "name": "Two practices, one AI pick"
+          },
+          {
+            "time": "0:10",
+            "name": "How researchers tested AI choices"
+          },
+          {
+            "time": "0:21",
+            "name": "Rating and price moved AI picks the most"
+          },
+          {
+            "time": "0:36",
+            "name": "Hotels: the same pattern"
+          },
+          {
+            "time": "0:46",
+            "name": "Reviews and replies to reviews"
+          },
+          {
+            "time": "0:58",
+            "name": "AI shopping agents: position and labels"
+          },
+          {
+            "time": "1:12",
+            "name": "Can you trust an AI's explanation?"
+          },
+          {
+            "time": "1:20",
+            "name": "Being found vs. being chosen"
+          },
+          {
+            "time": "1:32",
+            "name": "What local businesses can do (AEO)"
+          },
+          {
+            "time": "1:44",
+            "name": "See where your business stands"
+          }
+        ],
+        "transcript": "Two family practices. Same town, same services, almost the same reviews. You ask an AI which one to book. It picks one. Why? Researchers tested choices like this.\n\nThey showed AI models sets of five fictional doctors, varied every detail at random, and recorded over forty thousand picks.\n\nRating mattered most. A 4.7-star doctor was picked 31.4 percentage points more often, on average, than a 3.9. A $190 fee, instead of $90, cost 20 points.\n\nThe same team's hotel experiment showed the same pattern: plus 31.6 for the higher rating, and minus 30 for the most expensive room.\n\nMore reviews helped, but far less. A note that the owner replies to reviews made a small difference for doctors, and no measurable difference for hotels. The replies themselves were never tested.\n\nThen a different team sent AI shopping agents into a simulated store. All three favored the top row, but not the same columns. An Overall Pick badge lifted choices. Sponsored pushed them down. And their own explanations?\n\nIn the doctor study, the models didn't mention list position, even though it changed their picks. Here's the catch.\n\nIn every experiment, the researchers supplied the options. None tested how a business gets found in the first place. Being found and being chosen are different steps.\n\nSo our advice: earn a strong, genuine rating, keep your prices and details accurate everywhere AI looks, and track how often AI names you, across many answers.\n\nTo see where you stand, get your free AI audit at Local AI Registry."
+      }
     },
     {
       "id": "LAIR-R-2026-004",
