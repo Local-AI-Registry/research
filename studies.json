@@ -11,6 +11,30 @@
   ],
   "studies": [
     {
+      "id": "LAIR-R-2026-006",
+      "title": "How to Be Heard in Google AI Search: Google's Five Tips, Checked Against Local AI Registry Research",
+      "short_title": "How to Be Heard in Google AI Search",
+      "url": "google-ai-search-guidance-local-businesses/",
+      "date": "2026-12-09",
+      "type": "Brief",
+      "summary": "Google's December 2026 AI search guidance, checked against Local AI Registry research: businesses' own websites supplied only 6.5% of citations in 207 local Google AI answers, and a 4.7 rather than 3.9 star rating raised AI hotel picks by 31.6 percentage points in a reviewed experiment.",
+      "ai_assistants": [
+        "Google AI Overviews",
+        "Google AI Mode",
+        "ChatGPT",
+        "Gemini",
+        "Claude",
+        "Perplexity"
+      ],
+      "topics": [
+        "AI visibility",
+        "Citations",
+        "Reviews",
+        "Local search"
+      ],
+      "data_url": "google-ai-search-guidance-local-businesses/data/google-ai-search-guidance-local-businesses-data.csv"
+    },
+    {
       "id": "LAIR-R-2026-005",
       "title": "Why AI Chooses One Business Over Another: What Three Controlled Experiments Show",
       "short_title": "Why AI Chooses One Business Over Another",

@@ -1,0 +1,36 @@
+figure,figure_slug,figure_title,col_1,col_2,col_3,col_4,col_5
+Figure 1,brand-websites-ranked-but-not-cited-google-ai-overviews,Brand websites ranked on page one in 147 of 157 questions but were cited in only 70,Measure,Brand questions
+Figure 1,brand-websites-ranked-but-not-cited-google-ai-overviews,Brand websites ranked on page one in 147 of 157 questions but were cited in only 70,Brand questions asked,157
+Figure 1,brand-websites-ranked-but-not-cited-google-ai-overviews,Brand websites ranked on page one in 147 of 157 questions but were cited in only 70,Brand website ranked on page one,147
+Figure 1,brand-websites-ranked-but-not-cited-google-ai-overviews,Brand websites ranked on page one in 147 of 157 questions but were cited in only 70,Brand website cited by Google's AI,70
+Figure 2,business-websites-share-of-google-ai-local-citations,Businesses' own websites supplied 6.5% of citations in Google's local AI answers,Source type,Share of citations in local AI answers,Share in all other AI answers
+Figure 2,business-websites-share-of-google-ai-local-citations,Businesses' own websites supplied 6.5% of citations in Google's local AI answers,Other news outlets,32.0%,18.2%
+Figure 2,business-websites-share-of-google-ai-local-citations,Businesses' own websites supplied 6.5% of citations in Google's local AI answers,Gannett newspapers,28.3%,7.2%
+Figure 2,business-websites-share-of-google-ai-local-citations,Businesses' own websites supplied 6.5% of citations in Google's local AI answers,Social media,10.2%,14.1%
+Figure 2,business-websites-share-of-google-ai-local-citations,Businesses' own websites supplied 6.5% of citations in Google's local AI answers,"Portals (AOL, Yahoo, MSN)",8.2%,2.0%
+Figure 2,business-websites-share-of-google-ai-local-citations,Businesses' own websites supplied 6.5% of citations in Google's local AI answers,Everything else,7.6%,53.0%
+Figure 2,business-websites-share-of-google-ai-local-citations,Businesses' own websites supplied 6.5% of citations in Google's local AI answers,TEGNA TV stations,7.2%,0.4%
+Figure 2,business-websites-share-of-google-ai-local-citations,Businesses' own websites supplied 6.5% of citations in Google's local AI answers,Business’s own website,6.5%,5.1%
+Figure 3,social-posts-cited-but-too-thin-google-ai-local-answers-2x2,"Social posts were cited in 48% of local AI answers, but 78% were too thin to read",Source type,Local answers citing it,Cited pages read,Median readable words,Thin or error
+Figure 3,social-posts-cited-but-too-thin-google-ai-local-answers-2x2,"Social posts were cited in 48% of local AI answers, but 78% were too thin to read",Own website,35.7%,97,350,11.3%
+Figure 3,social-posts-cited-but-too-thin-google-ai-local-answers-2x2,"Social posts were cited in 48% of local AI answers, but 78% were too thin to read",Gannett,90.3%,424,453,14.6%
+Figure 3,social-posts-cited-but-too-thin-google-ai-local-answers-2x2,"Social posts were cited in 48% of local AI answers, but 78% were too thin to read",TEGNA TV,41.5%,108,514,0.0%
+Figure 3,social-posts-cited-but-too-thin-google-ai-local-answers-2x2,"Social posts were cited in 48% of local AI answers, but 78% were too thin to read",Other news,92.3%,479,499,0.2%
+Figure 3,social-posts-cited-but-too-thin-google-ai-local-answers-2x2,"Social posts were cited in 48% of local AI answers, but 78% were too thin to read",Portals,43.0%,123,639,0.0%
+Figure 3,social-posts-cited-but-too-thin-google-ai-local-answers-2x2,"Social posts were cited in 48% of local AI answers, but 78% were too thin to read",Social media,48.3%,152,8,78.3%
+Figure 3,social-posts-cited-but-too-thin-google-ai-local-answers-2x2,"Social posts were cited in 48% of local AI answers, but 78% were too thin to read",Everything else,39.1%,113,569,1.8%
+Figure 4,star-rating-and-price-effect-on-ai-hotel-recommendations,A 4.7 rather than 3.9 star rating raised AI hotel picks by 31.6 percentage points,Detail changed (reference level),Effect (percentage points),"95% CI, lower","95% CI, upper",Value
+Figure 4,star-rating-and-price-effect-on-ai-hotel-recommendations,A 4.7 rather than 3.9 star rating raised AI hotel picks by 31.6 percentage points,Rating 4.7 (vs 3.9),+31.65,30.94,32.36,Preprint value; published abstract reports +31.6
+Figure 4,star-rating-and-price-effect-on-ai-hotel-recommendations,A 4.7 rather than 3.9 star rating raised AI hotel picks by 31.6 percentage points,Eco-certified (Green Key),+11.61,11.04,12.18,Preprint value
+Figure 4,star-rating-and-price-effect-on-ai-hotel-recommendations,A 4.7 rather than 3.9 star rating raised AI hotel picks by 31.6 percentage points,Rating 4.3 (vs 3.9),+10.08,9.44,10.71,Preprint value
+Figure 4,star-rating-and-price-effect-on-ai-hotel-recommendations,A 4.7 rather than 3.9 star rating raised AI hotel picks by 31.6 percentage points,"2,100 reviews (vs 45)",+8.31,7.55,9.07,Preprint value
+Figure 4,star-rating-and-price-effect-on-ai-hotel-recommendations,A 4.7 rather than 3.9 star rating raised AI hotel picks by 31.6 percentage points,“Management responds” note,+0.11,-0.51,0.73,Preprint value
+Figure 4,star-rating-and-price-effect-on-ai-hotel-recommendations,A 4.7 rather than 3.9 star rating raised AI hotel picks by 31.6 percentage points,$189 per night (vs $129),-21.36,-22.17,-20.54,Preprint value
+Figure 4,star-rating-and-price-effect-on-ai-hotel-recommendations,A 4.7 rather than 3.9 star rating raised AI hotel picks by 31.6 percentage points,$249 per night (vs $129),-30.03,-30.75,-29.32,Preprint value; published abstract reports -30.0
+Figure 5,ai-visibility-needs-many-answers-confidence-interval,"After 10 AI answers, a 40% visibility rate could really be anywhere from 17% to 69%",Answers collected,95% interval for an observed 40% rate
+Figure 5,ai-visibility-needs-many-answers-confidence-interval,"After 10 AI answers, a 40% visibility rate could really be anywhere from 17% to 69%",5,12% to 77%
+Figure 5,ai-visibility-needs-many-answers-confidence-interval,"After 10 AI answers, a 40% visibility rate could really be anywhere from 17% to 69%",10,17% to 69%
+Figure 5,ai-visibility-needs-many-answers-confidence-interval,"After 10 AI answers, a 40% visibility rate could really be anywhere from 17% to 69%",20,22% to 61%
+Figure 5,ai-visibility-needs-many-answers-confidence-interval,"After 10 AI answers, a 40% visibility rate could really be anywhere from 17% to 69%",50,28% to 54%
+Figure 5,ai-visibility-needs-many-answers-confidence-interval,"After 10 AI answers, a 40% visibility rate could really be anywhere from 17% to 69%",100,31% to 50%
+Figure 5,ai-visibility-needs-many-answers-confidence-interval,"After 10 AI answers, a 40% visibility rate could really be anywhere from 17% to 69%",200,33% to 47%
