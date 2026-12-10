@@ -32,7 +32,37 @@
         "Reviews",
         "Local search"
       ],
-      "data_url": "google-ai-search-guidance-local-businesses/data/google-ai-search-guidance-local-businesses-data.csv"
+      "data_url": "google-ai-search-guidance-local-businesses/data/google-ai-search-guidance-local-businesses-data.csv",
+      "video": {
+        "youtube": "https://youtu.be/AIXKx-FAJ5k",
+        "length": "1:28",
+        "uploaded": "2026-12-09",
+        "title": "How to Show Up in Google AI Overviews: Google's 5 Tips, Checked Against Our Research",
+        "description": "How do you get your business into Google's AI Overviews and AI Mode? On December 1, 2026, Google shared five tips for being heard in AI search. Local AI Registry checked them against its research on local businesses: in 207 Google AI answers about local businesses, the businesses' own websites supplied only 6.5% of the citations.",
+        "chapters": [
+          {
+            "time": "0:00",
+            "name": "Google's 5 tips for being heard in AI search"
+          },
+          {
+            "time": "0:21",
+            "name": "Tip 1: first-hand content (only 6.5% from business sites)"
+          },
+          {
+            "time": "0:36",
+            "name": "Tip 3: social platforms, cited often but often too thin"
+          },
+          {
+            "time": "0:46",
+            "name": "Tip 4: reviews and a 4.7 vs 3.9 star rating"
+          },
+          {
+            "time": "1:04",
+            "name": "What local business owners can do"
+          }
+        ],
+        "transcript": "Google just shared five tips for being heard in AI search. Here's what our research adds.\n\nShare your unique expertise and experience. Use images and video. Be active on social and video platforms. Join real conversations, like forums and reviews. And help loyal visitors find you again.\n\nTip one: first-hand content. In 207 Google AI Overviews about local businesses, the businesses' own websites supplied just 6.5% of the citations. News outlets supplied two-thirds.\n\nTip three: platforms. In those answers, social posts were cited nearly half the time. But nearly four in five were too thin to read.\n\nTip four includes reviews. In a separate controlled experiment, AI models chose among hotels that researchers supplied. A 4.7 rating, instead of 3.9, raised the average chance of being picked by 31.6 percentage points. That's about being chosen from a list, not being found.\n\nSo, for business owners: publish what only you know. Earn honest reviews. And measure how often AI names you across many answers, not just one. The full analysis is on the Local AI Registry research page."
+      }
     },
     {
       "id": "LAIR-R-2026-005",
