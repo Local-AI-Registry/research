@@ -11,6 +11,29 @@
   ],
   "studies": [
     {
+      "id": "LAIR-R-2026-007",
+      "title": "Same Business, Many Addresses: When one business has several listings, how does a search system know which location is the right one?",
+      "short_title": "Same Business, Many Addresses",
+      "url": "same-business-many-addresses/",
+      "date": "2026-12-14",
+      "type": "Study",
+      "summary": "In a controlled open-source search test of 95 chain branches in the Manchester-Nashua, NH area, the right branch came first in 99.0% of searches with its street address and 47.4% without it; 106 of 2,192 local business listings (4.8%) carried potential identity conflict signals.",
+      "ai_assistants": [
+        "ChatGPT",
+        "Gemini",
+        "Claude",
+        "Perplexity",
+        "Google AI Overviews"
+      ],
+      "topics": [
+        "Business identity",
+        "Listings",
+        "Local search",
+        "Entity resolution"
+      ],
+      "data_url": "same-business-many-addresses/data/same-business-many-addresses-data.csv"
+    },
+    {
       "id": "LAIR-R-2026-006",
       "title": "How to Be Heard in Google AI Search: Google's Five Tips, Checked Against Local AI Registry Research",
       "short_title": "How to Be Heard in Google AI Search",

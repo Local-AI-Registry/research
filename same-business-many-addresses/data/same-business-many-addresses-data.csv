@@ -1,0 +1,55 @@
+figure,figure_slug,figure_title,col_1,col_2,col_3,col_4,col_5,col_6
+Figure 1,street-address-effect-right-branch-ranked-first,"With its street address removed, the right branch came first in 47.4% of searches, down from 99.0%",Condition,Right branch ranked first,95% CI low,95% CI high,Branches,Brands
+Figure 1,street-address-effect-right-branch-ranked-first,"With its street address removed, the right branch came first in 47.4% of searches, down from 99.0%",Street address in the listing,99.0%,96.5%,100.0%,95,41
+Figure 1,street-address-effect-right-branch-ranked-first,"With its street address removed, the right branch came first in 47.4% of searches, down from 99.0%",Street address removed from the listing,47.4%,33.7%,61.4%,95,41
+Figure 1,street-address-effect-right-branch-ranked-first,"With its street address removed, the right branch came first in 47.4% of searches, down from 99.0%",Random pick among the brand's branches,35.8%,,,95,41
+Figure 1,street-address-effect-right-branch-ranked-first,"With its street address removed, the right branch came first in 47.4% of searches, down from 99.0%","Difference, with vs without the street (percentage points)",51.6,,,95,41
+Figure 2,street-address-effect-by-search-setup-dumbbell,Removing the street address lowered first-place results in all four search setups we tested,Search setup,Street in listing,Street removed,Branches
+Figure 2,street-address-effect-by-search-setup-dumbbell,Removing the street address lowered first-place results in all four search setups we tested,"Keyword, full street (main test)",99.0%,47.4%,95
+Figure 2,street-address-effect-by-search-setup-dumbbell,Removing the street address lowered first-place results in all four search setups we tested,"Keyword, street name only",97.3%,57.5%,94
+Figure 2,street-address-effect-by-search-setup-dumbbell,Removing the street address lowered first-place results in all four search setups we tested,"Keyword + distance, full street",99.0%,62.1%,95
+Figure 2,street-address-effect-by-search-setup-dumbbell,Removing the street address lowered first-place results in all four search setups we tested,"Keyword + distance, street name",100.0%,73.4%,94
+Figure 3,town-name-not-enough-to-identify-chain-branch-waffle,"For 28 of 95 chain branches, the town name alone matched another branch of the same brand",Group,Branches
+Figure 3,town-name-not-enough-to-identify-chain-branch-waffle,"For 28 of 95 chain branches, the town name alone matched another branch of the same brand",Another branch of the same brand in the same town,28
+Figure 3,town-name-not-enough-to-identify-chain-branch-waffle,"For 28 of 95 chain branches, the town name alone matched another branch of the same brand",Only branch of the brand in its town,67
+Figure 4,business-listing-identity-conflict-signals-manchester-nashua,"106 of 2,192 business listings (4.8%) carried at least one potential identity conflict signal",Group (each listing counted once),Listings,Same-name pairs of this type
+Figure 4,business-listing-identity-conflict-signals-manchester-nashua,"106 of 2,192 business listings (4.8%) carried at least one potential identity conflict signal","Same street address, conflicting details",38,19
+Figure 4,business-listing-identity-conflict-signals-manchester-nashua,"106 of 2,192 business listings (4.8%) carried at least one potential identity conflict signal","Same street address, probable duplicate",22,11
+Figure 4,business-listing-identity-conflict-signals-manchester-nashua,"106 of 2,192 business listings (4.8%) carried at least one potential identity conflict signal",Same phone at different street addresses,44,22
+Figure 4,business-listing-identity-conflict-signals-manchester-nashua,"106 of 2,192 business listings (4.8%) carried at least one potential identity conflict signal",Only a phone shared by 3+ addresses,2,3
+Figure 4,business-listing-identity-conflict-signals-manchester-nashua,"106 of 2,192 business listings (4.8%) carried at least one potential identity conflict signal",Total flagged,106,55
+Figure 4,business-listing-identity-conflict-signals-manchester-nashua,"106 of 2,192 business listings (4.8%) carried at least one potential identity conflict signal",All listings analyzed,2192,
+Figure 5,same-street-address-map-pins-far-apart,16 pairs of listings with the same street address had map pins 0.5 to 7.2 km apart,Pair,Distance between map pins (m)
+Figure 5,same-street-address-map-pins-far-apart,16 pairs of listings with the same street address had map pins 0.5 to 7.2 km apart,Pair 1,521
+Figure 5,same-street-address-map-pins-far-apart,16 pairs of listings with the same street address had map pins 0.5 to 7.2 km apart,Pair 2,524
+Figure 5,same-street-address-map-pins-far-apart,16 pairs of listings with the same street address had map pins 0.5 to 7.2 km apart,Pair 3,568
+Figure 5,same-street-address-map-pins-far-apart,16 pairs of listings with the same street address had map pins 0.5 to 7.2 km apart,Pair 4,620
+Figure 5,same-street-address-map-pins-far-apart,16 pairs of listings with the same street address had map pins 0.5 to 7.2 km apart,Pair 5,695
+Figure 5,same-street-address-map-pins-far-apart,16 pairs of listings with the same street address had map pins 0.5 to 7.2 km apart,Pair 6,874
+Figure 5,same-street-address-map-pins-far-apart,16 pairs of listings with the same street address had map pins 0.5 to 7.2 km apart,Pair 7,1110
+Figure 5,same-street-address-map-pins-far-apart,16 pairs of listings with the same street address had map pins 0.5 to 7.2 km apart,Pair 8,1353
+Figure 5,same-street-address-map-pins-far-apart,16 pairs of listings with the same street address had map pins 0.5 to 7.2 km apart,Pair 9,1617
+Figure 5,same-street-address-map-pins-far-apart,16 pairs of listings with the same street address had map pins 0.5 to 7.2 km apart,Pair 10,1700
+Figure 5,same-street-address-map-pins-far-apart,16 pairs of listings with the same street address had map pins 0.5 to 7.2 km apart,Pair 11,2023
+Figure 5,same-street-address-map-pins-far-apart,16 pairs of listings with the same street address had map pins 0.5 to 7.2 km apart,Pair 12,3484
+Figure 5,same-street-address-map-pins-far-apart,16 pairs of listings with the same street address had map pins 0.5 to 7.2 km apart,Pair 13,3822
+Figure 5,same-street-address-map-pins-far-apart,16 pairs of listings with the same street address had map pins 0.5 to 7.2 km apart,Pair 14,4146
+Figure 5,same-street-address-map-pins-far-apart,16 pairs of listings with the same street address had map pins 0.5 to 7.2 km apart,Pair 15,5511
+Figure 5,same-street-address-map-pins-far-apart,16 pairs of listings with the same street address had map pins 0.5 to 7.2 km apart,Pair 16,7236
+Figure 6,simulated-outdated-listing-copy-search-test,"With a simulated copy at another address, brand + town searches could not tell it from the real listing: the copy's first-place score was 51.1%",Search typed,Branches,Original index: right branch first (score),With copy: right branch first (score),With copy: simulated copy first (score),With copy: another listing first (score)
+Figure 6,simulated-outdated-listing-copy-search-test,"With a simulated copy at another address, brand + town searches could not tell it from the real listing: the copy's first-place score was 51.1%",Brand + town,67,93.3%,42.7%,51.1%,6.2%
+Figure 6,simulated-outdated-listing-copy-search-test,"With a simulated copy at another address, brand + town searches could not tell it from the real listing: the copy's first-place score was 51.1%",Brand + ZIP code,90,92.2%,68.9%,23.6%,7.6%
+Figure 6,simulated-outdated-listing-copy-search-test,"With a simulated copy at another address, brand + town searches could not tell it from the real listing: the copy's first-place score was 51.1%",Brand + street name,94,97.3%,93.4%,3.9%,2.7%
+Figure 6,simulated-outdated-listing-copy-search-test,"With a simulated copy at another address, brand + town searches could not tell it from the real listing: the copy's first-place score was 51.1%",Brand + full address,95,99.0%,99.0%,0.0%,1.0%
+Figure 7,web-check-of-20-chain-branches-listing-problems,A web check of 20 test branches confirmed 16; 1 had a documented move and 3 could not be resolved,Result,Branches
+Figure 7,web-check-of-20-chain-branches-listing-problems,A web check of 20 test branches confirmed 16; 1 had a documented move and 3 could not be resolved,Confirmed at the listed address,16
+Figure 7,web-check-of-20-chain-branches-listing-problems,A web check of 20 test branches confirmed 16; 1 had a documented move and 3 could not be resolved,Documented move; old address still listed,1
+Figure 7,web-check-of-20-chain-branches-listing-problems,A web check of 20 test branches confirmed 16; 1 had a documented move and 3 could not be resolved,Unresolved: name differs at same address and phone,1
+Figure 7,web-check-of-20-chain-branches-listing-problems,A web check of 20 test branches confirmed 16; 1 had a documented move and 3 could not be resolved,Unresolved: house number differs between sources,1
+Figure 7,web-check-of-20-chain-branches-listing-problems,A web check of 20 test branches confirmed 16; 1 had a documented move and 3 could not be resolved,Unresolved: only weak evidence found,1
+Figure 8,ai-assisted-check-of-65-listing-pairs-heatmap,"AI-assisted classification of 65 selected pairs: 22 duplicates, 32 different branches, 11 uncertain and none unrelated",Rule label,Same place,Branches,Unrelated,Uncertain
+Figure 8,ai-assisted-check-of-65-listing-pairs-heatmap,"AI-assisted classification of 65 selected pairs: 22 duplicates, 32 different branches, 11 uncertain and none unrelated",Rule: same place,10,0,0,1
+Figure 8,ai-assisted-check-of-65-listing-pairs-heatmap,"AI-assisted classification of 65 selected pairs: 22 duplicates, 32 different branches, 11 uncertain and none unrelated",Rule: branch,4,16,0,5
+Figure 8,ai-assisted-check-of-65-listing-pairs-heatmap,"AI-assisted classification of 65 selected pairs: 22 duplicates, 32 different branches, 11 uncertain and none unrelated",Rule: maybe a different business,0,4,0,2
+Figure 8,ai-assisted-check-of-65-listing-pairs-heatmap,"AI-assisted classification of 65 selected pairs: 22 duplicates, 32 different branches, 11 uncertain and none unrelated",Rule: uncertain,5,12,0,2
+Figure 8,ai-assisted-check-of-65-listing-pairs-heatmap,"AI-assisted classification of 65 selected pairs: 22 duplicates, 32 different branches, 11 uncertain and none unrelated","Rule: likely same, unconfirmed",3,0,0,1
