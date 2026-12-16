@@ -31,7 +31,45 @@
         "Local search",
         "Entity resolution"
       ],
-      "data_url": "same-business-many-addresses/data/same-business-many-addresses-data.csv"
+      "data_url": "same-business-many-addresses/data/same-business-many-addresses-data.csv",
+      "video": {
+        "youtube": "https://youtu.be/6jFzRBZYMC4",
+        "length": "2:12",
+        "uploaded": "2026-12-16",
+        "title": "Same Business, Many Addresses: A Missing Street Address Cut Search Accuracy From 99% to 47%",
+        "description": "When several listings share one business name, how does a search system know which location you mean? In a controlled Local AI Registry test, an open-source search system ranked the right chain branch first in 99.0% of searches when its listing had the street address, and in 47.4% when only that street address was removed from the listing.",
+        "chapters": [
+          {
+            "time": "0:00",
+            "name": "One business name, which location?"
+          },
+          {
+            "time": "0:15",
+            "name": "The street address test"
+          },
+          {
+            "time": "0:44",
+            "name": "The result: 99.0% vs 47.4%"
+          },
+          {
+            "time": "1:06",
+            "name": "Why brand + town is not enough"
+          },
+          {
+            "time": "1:18",
+            "name": "Conflict signals in real listings"
+          },
+          {
+            "time": "1:35",
+            "name": "What a local business can do"
+          },
+          {
+            "time": "1:52",
+            "name": "The takeaway"
+          }
+        ],
+        "transcript": "One business name. Three locations on the map. When someone searches for one of them, how does a search system know which one they mean? It has to work it out from records: names, addresses, phone numbers and map pins. And those records don't always agree.\n\nLocal AI Registry put this to a controlled test in the Manchester-Nashua area of New Hampshire. We searched for 95 branches of 41 chains among 17,845 place records from Overture Maps, using an open-source keyword search system. Each search named the brand and the exact street address from the listing. Then we removed the street address from that one listing, and only from the listing. The search, the system and every other record stayed the same.\n\nWith the street address in the listing, the right branch ranked first in 99.0% of searches. Without it, 47.4%. That's a drop of 51.6 percentage points. The search used the exact address, a favorable case, and the system was open-source. We did not test ChatGPT, Gemini or Google.\n\nWhy does one field matter so much? For chains, the brand and the town are often not enough. For 28 of the 95 branches, another branch of the same brand was in the same town.\n\nReal listing data needs checking, too. In the same area, 106 of 2,192 local business listings carried a potential identity conflict signal, like a possible duplicate or a map pin far from its address. A flag to check, not a confirmed error.\n\nSo where you show a public address, keep it complete and written the same way everywhere. Give each branch its own listing. And after a move, check your old listings again. None of this guarantees an AI recommendation, but it makes clear which location your information describes.\n\nIn this test, the name said which brand. The street address said which branch. Read the full study at localairegistry.com/research."
+      }
     },
     {
       "id": "LAIR-R-2026-006",
