@@ -11,6 +11,26 @@
   ],
   "studies": [
     {
+      "id": "LAIR-R-2026-008",
+      "title": "The Booking Gap in the Age of ChatGPT Skydive: What 1,222 med spa home pages reveal about online booking infrastructure",
+      "short_title": "The Booking Gap",
+      "url": "booking-gap-chatgpt-skydive/",
+      "date": "2026-12-16",
+      "type": "Study",
+      "summary": "Inspired by the launch of ChatGPT Skydive, Local AI Registry audited med spa websites in four US metro areas: 83.9% of 1,222 readable home pages showed a booking button, but an estimated 25% of first booking links reached online scheduling; no AI agent was tested.",
+      "ai_assistants": [
+        "ChatGPT"
+      ],
+      "topics": [
+        "ChatGPT Skydive",
+        "AI agents",
+        "Online booking",
+        "Med spas",
+        "Websites"
+      ],
+      "data_url": "booking-gap-chatgpt-skydive/data/booking-gap-chatgpt-skydive-data.csv"
+    },
+    {
       "id": "LAIR-R-2026-007",
       "title": "Same Business, Many Addresses: When one business has several listings, how does a search system know which location is the right one?",
       "short_title": "Same Business, Many Addresses",
