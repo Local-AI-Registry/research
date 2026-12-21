@@ -11,6 +11,27 @@
   ],
   "studies": [
     {
+      "id": "LAIR-R-2026-009",
+      "title": "The Legal Answer Gap: Two-Thirds of ChatGPT's Lawyer Picks Were Missing From Google's First Page. A matched search study across five US cities and five legal practice areas.",
+      "short_title": "The Legal Answer Gap",
+      "url": "legal-answer-gap-google-vs-chatgpt-lawyers/",
+      "date": "2026-12-21",
+      "type": "Study",
+      "summary": "In a matched test of 18 fully captured lawyer searches in five US cities, 62 of 93 law firm recommendations from ChatGPT (66.7%) were missing from Google's first page for the same search; none of 5 bankruptcy searches showed a Google AI Overview, and a directory held Google's #1 organic spot on all 19 pages.",
+      "ai_assistants": [
+        "ChatGPT",
+        "Google AI Overviews"
+      ],
+      "topics": [
+        "Law firms",
+        "Google AI Overviews",
+        "ChatGPT",
+        "Local search",
+        "AI visibility"
+      ],
+      "data_url": "legal-answer-gap-google-vs-chatgpt-lawyers/data/legal-answer-gap-google-vs-chatgpt-lawyers-data.csv"
+    },
+    {
       "id": "LAIR-R-2026-008",
       "title": "The Booking Gap in the Age of ChatGPT Skydive: What 1,222 med spa home pages reveal about online booking infrastructure",
       "short_title": "The Booking Gap",
