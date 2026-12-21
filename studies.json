@@ -49,7 +49,41 @@
         "Med spas",
         "Websites"
       ],
-      "data_url": "booking-gap-chatgpt-skydive/data/booking-gap-chatgpt-skydive-data.csv"
+      "data_url": "booking-gap-chatgpt-skydive/data/booking-gap-chatgpt-skydive-data.csv",
+      "video": {
+        "youtube": "https://youtu.be/Hr_7oHl19Ys",
+        "length": "1:39",
+        "uploaded": "2026-12-17",
+        "title": "ChatGPT Skydive: What Happens After AI Recommends Your Business?",
+        "description": "What happens after AI recommends your business? In a Local AI Registry audit of med spa websites in four US metro areas, 83.9% of 1,222 readable home pages showed a booking button, and an estimated 25.3% of those pages' first booking links reached visible online scheduling.",
+        "chapters": [
+          {
+            "time": "0:00",
+            "name": "ChatGPT Skydive and the next step"
+          },
+          {
+            "time": "0:12",
+            "name": "What is the booking gap?"
+          },
+          {
+            "time": "0:26",
+            "name": "How we audited 1,222 med spa home pages"
+          },
+          {
+            "time": "0:41",
+            "name": "Booking buttons vs. visible online scheduling"
+          },
+          {
+            "time": "1:04",
+            "name": "What this audit does and does not show"
+          },
+          {
+            "time": "1:21",
+            "name": "Recommended vs. ready"
+          }
+        ],
+        "transcript": "OpenAI’s new ChatGPT Skydive can see your Mac’s screen and operate the computer for you. AI can already recommend your business. But what happens when it tries to take the next step?\n\nSomeone asks AI for a med spa. AI recommends one. Next comes the website, then a booking link. Local AI Registry calls the distance between being recommended and having a working path to an appointment the booking gap.\n\nWe audited med spa websites in four metro areas. 2,452 listings led to 1,834 unique web addresses, and 1,222 home pages our crawler could read.\n\n83.9% of those home pages showed a booking button. We followed the first booking link on a random sample of 160 of those 1,025 pages. An estimated 25.3% reached visible online scheduling. Others reached a booking platform page with no scheduling visible, a form, or an information page. And some could not be reached.\n\nThe first link isn’t the only way to book, so this is not a failure rate. And 125 website domains did not resolve when we checked. This was a website audit. We did not test Skydive or any other AI agent, and a visible schedule doesn’t confirm an open appointment.\n\nBeing recommended by AI is one thing. Being ready for what comes next is another. The full research is on the Local AI Registry research page."
+      }
     },
     {
       "id": "LAIR-R-2026-007",
