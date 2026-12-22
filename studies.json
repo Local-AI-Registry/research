@@ -29,7 +29,45 @@
         "Local search",
         "AI visibility"
       ],
-      "data_url": "legal-answer-gap-google-vs-chatgpt-lawyers/data/legal-answer-gap-google-vs-chatgpt-lawyers-data.csv"
+      "data_url": "legal-answer-gap-google-vs-chatgpt-lawyers/data/legal-answer-gap-google-vs-chatgpt-lawyers-data.csv",
+      "video": {
+        "youtube": "https://youtu.be/zp_YXM6y0Hs",
+        "length": "1:56",
+        "uploaded": "2026-12-22",
+        "title": "ChatGPT Recommends Different Lawyers Than Google (New Data)",
+        "description": "In a Local AI Registry test of 18 matched lawyer searches in five US cities, 62 of 93 law firm recommendations from ChatGPT (66.7%) were not on Google's first page for the same search.",
+        "chapters": [
+          {
+            "time": "0:00",
+            "name": "Do ChatGPT and Google recommend the same lawyers?"
+          },
+          {
+            "time": "0:15",
+            "name": "Exhibit A: how many ChatGPT picks were on Google's first page?"
+          },
+          {
+            "time": "0:34",
+            "name": "Exhibit B: does Google's AI Overview name the firms on Google's map?"
+          },
+          {
+            "time": "0:53",
+            "name": "Exhibit C: is there an AI Overview for bankruptcy lawyers?"
+          },
+          {
+            "time": "1:10",
+            "name": "Plot twist: does ChatGPT give the same answer twice?"
+          },
+          {
+            "time": "1:21",
+            "name": "The verdict: what should a law firm check?"
+          },
+          {
+            "time": "1:37",
+            "name": "Read the full study"
+          }
+        ],
+        "transcript": "Two out of three of ChatGPT’s law firm recommendations weren’t on Google’s first page. Same question. Same city. Same day. We checked 18 searches in 5 US cities. So naturally, we opened a case.\n\nExhibit A. ChatGPT gave us 93 law firm recommendations. For each one, we checked Google’s first page for the exact same search: the AI Overview, the map results, and the law firm websites in the top 10. 62 weren’t there. Not missing from Google. Missing from that page.\n\nExhibit B. In 13 searches with an AI Overview, Google’s map showed 49 law firm spots. Google’s own AI Overview named 31 of them. 63%. ChatGPT named 11. 22%. Your Honor, the witnesses did not compare notes.\n\nExhibit C. Bankruptcy. In our 5 bankruptcy searches, Google showed no AI Overview at all. We asked ChatGPT each question twice, and it named law firms all 10 times. Only 5 searches. But a very quiet courtroom.\n\nPlot twist. We asked ChatGPT all 25 questions again, about 14 minutes later. About two-thirds of the firms came back. Not one list was identical.\n\nThe verdict. A Google ranking is part of the story, not the whole story. Check Google, the AI Overview, and ChatGPT separately. Then check again next month. One day, 18 searches: a snapshot, not a census.\n\nRead the full evidence at localairegistry.com/research. Want to start showing up in AI answers? Claim your free page on Local AI Registry. Case adjourned."
+      }
     },
     {
       "id": "LAIR-R-2026-008",
