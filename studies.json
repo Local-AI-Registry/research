@@ -11,6 +11,28 @@
   ],
   "studies": [
     {
+      "id": "LAIR-R-2026-010",
+      "title": "Can You Trust AI With Your Christmas Dinner Plans? The Christmas Answer Gap: a matched test of ChatGPT and Claude on 60 restaurants in five US cities",
+      "short_title": "The Christmas Answer Gap",
+      "url": "christmas-answer-gap-ai-opening-hours/",
+      "date": "2026-12-23",
+      "type": "Study",
+      "summary": "In a matched test of 60 restaurants in five US cities, 111 of 120 answers from ChatGPT and Claude reached the right open or closed conclusion for Christmas Day 2026 and 1 was wrong; the assistants differed mainly in certainty (28 Claude answers said a restaurant \"is listed as\" open or closed, and ChatGPT could not confirm 8), so no overall winner is named.",
+      "ai_assistants": [
+        "ChatGPT",
+        "Claude"
+      ],
+      "topics": [
+        "Restaurants",
+        "Holiday hours",
+        "ChatGPT",
+        "Claude",
+        "Google Business Profile",
+        "AI visibility"
+      ],
+      "data_url": "christmas-answer-gap-ai-opening-hours/data/christmas-answer-gap-ai-opening-hours-data.csv"
+    },
+    {
       "id": "LAIR-R-2026-009",
       "title": "The Legal Answer Gap: Two-Thirds of ChatGPT's Lawyer Picks Were Missing From Google's First Page. A matched search study across five US cities and five legal practice areas.",
       "short_title": "The Legal Answer Gap",

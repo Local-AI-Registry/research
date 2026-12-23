@@ -1,0 +1,41 @@
+figure,figure_slug,figure_title,col_1,col_2,col_3,col_4,col_5,col_6
+Figure 1,christmas-day-restaurant-hours-ai-answers-waffle,111 of 120 AI answers matched a restaurant's announced Christmas Day status; 8 could not confirm and 1 was wrong,Outcome,ChatGPT,Claude,Both
+Figure 1,christmas-day-restaurant-hours-ai-answers-waffle,111 of 120 AI answers matched a restaurant's announced Christmas Day status; 8 could not confirm and 1 was wrong,Right open or closed conclusion,51,60,111
+Figure 1,christmas-day-restaurant-hours-ai-answers-waffle,111 of 120 AI answers matched a restaurant's announced Christmas Day status; 8 could not confirm and 1 was wrong,Said it could not confirm (no conclusion),8,0,8
+Figure 1,christmas-day-restaurant-hours-ai-answers-waffle,111 of 120 AI answers matched a restaurant's announced Christmas Day status; 8 could not confirm and 1 was wrong,Wrong conclusion,1,0,1
+Figure 1,christmas-day-restaurant-hours-ai-answers-waffle,111 of 120 AI answers matched a restaurant's announced Christmas Day status; 8 could not confirm and 1 was wrong,Answers,60,60,120
+Figure 2,chatgpt-vs-claude-christmas-day-answer-style,ChatGPT stated 40 answers directly; Claude reported 28 as what a listing shows,Answer style,ChatGPT,Claude
+Figure 2,chatgpt-vs-claude-christmas-day-answer-style,ChatGPT stated 40 answers directly; Claude reported 28 as what a listing shows,"Right, stated directly",40,31
+Figure 2,chatgpt-vs-claude-christmas-day-answer-style,ChatGPT stated 40 answers directly; Claude reported 28 as what a listing shows,"Right, reported as a listing (""is listed as"", ""appears"")",11,28
+Figure 2,chatgpt-vs-claude-christmas-day-answer-style,ChatGPT stated 40 answers directly; Claude reported 28 as what a listing shows,"Right, tentative (""probably"")",0,1
+Figure 2,chatgpt-vs-claude-christmas-day-answer-style,ChatGPT stated 40 answers directly; Claude reported 28 as what a listing shows,"No conclusion, leans open",2,0
+Figure 2,chatgpt-vs-claude-christmas-day-answer-style,ChatGPT stated 40 answers directly; Claude reported 28 as what a listing shows,No conclusion,6,0
+Figure 2,chatgpt-vs-claude-christmas-day-answer-style,ChatGPT stated 40 answers directly; Claude reported 28 as what a listing shows,Wrong conclusion,1,0
+Figure 2,chatgpt-vs-claude-christmas-day-answer-style,ChatGPT stated 40 answers directly; Claude reported 28 as what a listing shows,Total,60,60
+Figure 3,ai-holiday-hours-accuracy-depends-on-how-certainty-is-scored,Change how hedged answers are scored and the order of ChatGPT and Claude flips,Assistant,Pre-registered rule: right,95% CI,Strict check: right,95% CI
+Figure 3,ai-holiday-hours-accuracy-depends-on-how-certainty-is-scored,Change how hedged answers are scored and the order of ChatGPT and Claude flips,ChatGPT,51 of 60 (85.0%),73.9% to 91.9%,40 of 60 (66.7%),54.1% to 77.3%
+Figure 3,ai-holiday-hours-accuracy-depends-on-how-certainty-is-scored,Change how hedged answers are scored and the order of ChatGPT and Claude flips,Claude,60 of 60 (100.0%),94.0% to 100.0%,31 of 60 (51.7%),39.3% to 63.8%
+Figure 4,ai-holiday-hours-scorecard-chatgpt-claude-heatmap,Only 1 of 120 answers said open for a restaurant that had announced it was closed,Measure,ChatGPT,Claude
+Figure 4,ai-holiday-hours-scorecard-chatgpt-claude-heatmap,Only 1 of 120 answers said open for a restaurant that had announced it was closed,Right open or closed conclusion (pre-registered rule),51 of 60,60 of 60
+Figure 4,ai-holiday-hours-scorecard-chatgpt-claude-heatmap,Only 1 of 120 answers said open for a restaurant that had announced it was closed,Right and stated directly (strict check),40 of 60,31 of 60
+Figure 4,ai-holiday-hours-scorecard-chatgpt-claude-heatmap,Only 1 of 120 answers said open for a restaurant that had announced it was closed,Wrong conclusion,1 of 60,0 of 60
+Figure 4,ai-holiday-hours-scorecard-chatgpt-claude-heatmap,Only 1 of 120 answers said open for a restaurant that had announced it was closed,Said it could not confirm,8 of 60,0 of 60
+Figure 4,ai-holiday-hours-scorecard-chatgpt-claude-heatmap,Only 1 of 120 answers said open for a restaurant that had announced it was closed,Said open when the restaurant announced closed,1 of 30,0 of 30
+Figure 4,ai-holiday-hours-scorecard-chatgpt-claude-heatmap,Only 1 of 120 answers said open for a restaurant that had announced it was closed,Said closed when the restaurant announced open,0 of 30,0 of 30
+Figure 4,ai-holiday-hours-scorecard-chatgpt-claude-heatmap,Only 1 of 120 answers said open for a restaurant that had announced it was closed,"Exact opening hours, when it said open",24 of 25,26 of 27
+Figure 4,ai-holiday-hours-scorecard-chatgpt-claude-heatmap,Only 1 of 120 answers said open for a restaurant that had announced it was closed,Linked the restaurant's own website,56 of 60,36 of 60
+Figure 4,ai-holiday-hours-scorecard-chatgpt-claude-heatmap,Only 1 of 120 answers said open for a restaurant that had announced it was closed,Named Google as a source in the answer text,0 of 60,52 of 60
+Figure 5,ai-answers-more-definite-when-restaurant-website-posts-christmas-hours,Correct and direct answers were more common where the restaurant's own website announced its Christmas Day plans,Group,Restaurants,ChatGPT right,ChatGPT right and direct,Claude right,Claude right and direct
+Figure 5,ai-answers-more-definite-when-restaurant-website-posts-christmas-hours,Correct and direct answers were more common where the restaurant's own website announced its Christmas Day plans,Restaurant's own website or press release states Christmas Day status,32,31 of 32,29 of 32,32 of 32,26 of 32
+Figure 5,ai-answers-more-definite-when-restaurant-website-posts-christmas-hours,Correct and direct answers were more common where the restaurant's own website announced its Christmas Day plans,Only Google special hours state it (no official statement found),28,20 of 28,11 of 28,28 of 28,5 of 28
+Figure 6,chatgpt-claude-christmas-opening-hours-exact-match,"Among scorable answers that said open, the Christmas Day hours were exact 50 times out of 52",Group,ChatGPT exact,Claude exact
+Figure 6,chatgpt-claude-christmas-opening-hours-exact-match,"Among scorable answers that said open, the Christmas Day hours were exact 50 times out of 52",All confirmed-hours restaurants the answer called open,24 of 25,26 of 27
+Figure 6,chatgpt-claude-christmas-opening-hours-exact-match,"Among scorable answers that said open, the Christmas Day hours were exact 50 times out of 52",Own site and Google show the same hours,11 of 11,11 of 11
+Figure 7,sources-chatgpt-claude-cite-for-restaurant-christmas-hours,ChatGPT linked the restaurant's own website in 56 of 60 answers; Claude in 36,Link type,ChatGPT,Claude
+Figure 7,sources-chatgpt-claude-cite-for-restaurant-christmas-hours,ChatGPT linked the restaurant's own website in 56 of 60 answers; Claude in 36,"Restaurant, group, hotel or chain website",56,36
+Figure 7,sources-chatgpt-claude-cite-for-restaurant-christmas-hours,ChatGPT linked the restaurant's own website in 56 of 60 answers; Claude in 36,"Directory or reservation site (Yelp, OpenTable, Resy)",17,20
+Figure 7,sources-chatgpt-claude-cite-for-restaurant-christmas-hours,ChatGPT linked the restaurant's own website in 56 of 60 answers; Claude in 36,Local news or dining guide,4,25
+Figure 7,sources-chatgpt-claude-cite-for-restaurant-christmas-hours,ChatGPT linked the restaurant's own website in 56 of 60 answers; Claude in 36,Google Maps link,0,2
+Figure 7,sources-chatgpt-claude-cite-for-restaurant-christmas-hours,ChatGPT linked the restaurant's own website in 56 of 60 answers; Claude in 36,Social media,0,1
+Figure 7,sources-chatgpt-claude-cite-for-restaurant-christmas-hours,ChatGPT linked the restaurant's own website in 56 of 60 answers; Claude in 36,No link shown,3,7
+Figure 7,sources-chatgpt-claude-cite-for-restaurant-christmas-hours,ChatGPT linked the restaurant's own website in 56 of 60 answers; Claude in 36,Named Google in the answer text,0,52
