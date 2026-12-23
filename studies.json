@@ -30,7 +30,45 @@
         "Google Business Profile",
         "AI visibility"
       ],
-      "data_url": "christmas-answer-gap-ai-opening-hours/data/christmas-answer-gap-ai-opening-hours-data.csv"
+      "data_url": "christmas-answer-gap-ai-opening-hours/data/christmas-answer-gap-ai-opening-hours-data.csv",
+      "video": {
+        "youtube": "https://youtu.be/v9WwPzuheS8",
+        "length": "1:56",
+        "uploaded": "2026-12-23",
+        "title": "Can You Trust AI With Your Christmas Dinner Plans?",
+        "description": "Is the restaurant actually open on Christmas Day? Local AI Registry asked ChatGPT and Claude about the same 60 restaurants in five US cities, and 111 of 120 answers matched the restaurant's announced Christmas Day 2026 status. 8 could not confirm. Only 1 was wrong.",
+        "chapters": [
+          {
+            "time": "0:00",
+            "name": "Is the restaurant open on Christmas Day?"
+          },
+          {
+            "time": "0:23",
+            "name": "The verdict: 111 of 120 AI answers"
+          },
+          {
+            "time": "0:34",
+            "name": "Were the Christmas hours right?"
+          },
+          {
+            "time": "0:44",
+            "name": "ChatGPT vs Claude: who wins?"
+          },
+          {
+            "time": "1:08",
+            "name": "The clue that matters for restaurants"
+          },
+          {
+            "time": "1:24",
+            "name": "What restaurant owners should do before a holiday"
+          },
+          {
+            "time": "1:38",
+            "name": "Get your business found in AI answers"
+          }
+        ],
+        "transcript": "It’s Christmas. Everyone’s hungry, and nobody knows which restaurants are open. So naturally, you ask AI. We put two investigators on the case: ChatGPT and Claude. 60 real restaurants in 5 US cities. Half had announced they’d be open on Christmas Day, half closed. We checked what they announced, not who actually opens.\n\nThe verdict: 111 of 120 answers matched what the restaurant announced. 8 couldn’t confirm. Only 1 was wrong, and even that one warned us the restaurant’s own website said closed.\n\nAnd the hours? When an answer said open, and we could check them, they were exact 50 times out of 52. Meanwhile, back at the table, dinner is still pending.\n\nOur two investigators do have different styles. ChatGPT likes to say it straight: open, noon to 9. Claude reads you the listing: it’s listed as closed. Both are right. So who wins? Count every answer that matched, and Claude leads, 60 to 51. Count only the direct answers, and ChatGPT leads, 40 to 31. No overall winner. Just two different styles.\n\nHere’s the clue that matters for businesses. All 8 answers that couldn’t confirm were about restaurants where we found no Christmas notice on their own website. Only Google holiday hours. Correct, direct answers were more common when the restaurant had announced its plans. A pattern, not proof.\n\nSo if you run a business, post your holiday hours on your own website, and set the same hours on your Google Business Profile. Because being open is one thing. Making sure customers can find out you’re open is another. And that’s not just a Christmas problem.\n\nIf you want your business to be easier to find in AI answers, Local AI Registry can help. The full study is on the Local AI Registry research page. Merry Christmas!"
+      }
     },
     {
       "id": "LAIR-R-2026-009",
