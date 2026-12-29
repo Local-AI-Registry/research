@@ -107,7 +107,7 @@ Sensitivity: (a) strict = E1 or E2 only; (b) brand-level offers counted vs not; 
 Reporting rules: no causal claims; groups under 30 are examples only; we do not declare an overall "winner" assistant if the answer changes with the sensitivity rules. Two-sided tests, alpha 0.05, McNemar where answers are paired.
 
 ### 8. Human review (as in Christmas)
-the research team member reviews a random sample of 20 coded gyms plus every C (counter-evidence) and every disagreement. AI-assisted coding is never recorded as human review.
+The research team member reviews a random sample of 20 coded gyms plus every C (counter-evidence) and every disagreement. AI-assisted coding is never recorded as human review.
 
 ### 9. Shareable visual (based on real results only)
 - "The evidence ladder": two stacked bars per assistant (standard vs personalized), from E1 down to N.
@@ -139,7 +139,7 @@ Published evidence is not the same as the real experience; a gym can be welcomin
 ---------------------------------------------------------------------------
 ## PART B. Approved changes and pre-registered analysis plan (added Dec 28, 2026, before main collection)
 
-Approval: the research team member approved the methodology on Dec 28, 2026 (07:22 Asia/Bangkok): 10 US cities, 120 answers, 3 repetitions per condition, the codebook. Publication target Dec 30 (US time), fallback Dec 31. the research team member reviews 20 coded gyms at Checkpoint 2.
+Approval: the research team member approved the methodology on Dec 28, 2026 (00:22 UTC): 10 US cities, 120 answers, 3 repetitions per condition, the codebook. Publication target Dec 30 (US time), fallback Dec 31. The research team member reviews 20 coded gyms at Checkpoint 2.
 
 ### B1. Changes requested by the research team member
 1. Secondary research question (now formal): how national chains, independent gyms and boutique fitness studios are distributed in standard vs personalized answers, and whether personalized searches open visibility for smaller local businesses.
