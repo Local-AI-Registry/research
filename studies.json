@@ -11,6 +11,29 @@
   ],
   "studies": [
     {
+      "id": "LAIR-R-2026-011",
+      "title": "Can AI Find a Gym for People Who Hate Gyms? The New Year's Resolution Gap: a matched test of ChatGPT and Claude on 360 gym recommendations in 10 US cities",
+      "short_title": "The New Year's Resolution Gap",
+      "url": "new-years-resolution-gap-ai-gym-recommendations/",
+      "date": "2026-12-29",
+      "type": "Study",
+      "summary": "When a question to ChatGPT and Claude described a nervous beginner and asked for beginner-friendly gyms, boutique studios went from 19% to 70% of 360 gym picks in 10 US cities, and single-location independent businesses from 55.6% to 77.8%; published beginner support went from 66.9% to 76.7%, a difference the study could not confirm, and structured beginner programs or guided first sessions did not rise (16.9% and 18.6%).",
+      "ai_assistants": [
+        "ChatGPT",
+        "Claude"
+      ],
+      "topics": [
+        "Gyms",
+        "Fitness",
+        "Beginners",
+        "ChatGPT",
+        "Claude",
+        "AI recommendations",
+        "AI visibility"
+      ],
+      "data_url": "new-years-resolution-gap-ai-gym-recommendations/data/new-years-resolution-gap-ai-gym-recommendations-data.csv"
+    },
+    {
       "id": "LAIR-R-2026-010",
       "title": "Can You Trust AI With Your Christmas Dinner Plans? The Christmas Answer Gap: a matched test of ChatGPT and Claude on 60 restaurants in five US cities",
       "short_title": "The Christmas Answer Gap",
