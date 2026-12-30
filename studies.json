@@ -31,7 +31,49 @@
         "AI recommendations",
         "AI visibility"
       ],
-      "data_url": "new-years-resolution-gap-ai-gym-recommendations/data/new-years-resolution-gap-ai-gym-recommendations-data.csv"
+      "data_url": "new-years-resolution-gap-ai-gym-recommendations/data/new-years-resolution-gap-ai-gym-recommendations-data.csv",
+      "video": {
+        "youtube": "https://youtu.be/FDDG5tgi14k",
+        "length": "1:47",
+        "uploaded": "2026-12-30",
+        "title": "Can AI Find a Gym for People Who Hate Gyms",
+        "description": "Can AI find a gym for people who hate gyms? The Local AI Registry research team asked ChatGPT and Claude for gyms in 10 US cities, two ways: the standard way and the way a nervous beginner would ask. The lists changed a lot.",
+        "chapters": [
+          {
+            "time": "0:00",
+            "name": "New year, new me (and one problem)"
+          },
+          {
+            "time": "0:12",
+            "name": "Two questions for the AI matchmakers"
+          },
+          {
+            "time": "0:25",
+            "name": "We tested it for real"
+          },
+          {
+            "time": "0:37",
+            "name": "Boutique studios: 19% to 70%"
+          },
+          {
+            "time": "0:48",
+            "name": "One catch and a plot twist"
+          },
+          {
+            "time": "1:09",
+            "name": "Why this matters beyond gyms"
+          },
+          {
+            "time": "1:21",
+            "name": "What to say about your business"
+          },
+          {
+            "time": "1:31",
+            "name": "The full study"
+          }
+        ],
+        "transcript": "New year, new me. There’s just one small problem. I hate gyms. So our hero asks AI, and meets two very enthusiastic matchmakers: ChatGPT and Claude.\n\nFirst request: recommend three of the best gyms in my city. Then the honest version: I’m a complete beginner and find gyms intimidating. Recommend three beginner-friendly gyms. And the whole list changes.\n\nWe tested it for real: 10 US cities, 120 answers, 360 gym picks. Ask the same way twice, and the lists overlap about 42%. Ask the beginner way? 5%.\n\nHere’s the big shift. Boutique studios went from 19% of the picks to 70%. And single-location independent businesses went from about 56% to 78%.\n\nOne catch: that question also asked for beginner-friendly gyms, so we can’t tell if it was the nerves or the request. Plot twist: did those picks publish more structured beginner help, like a guided first session? Not really. Under 1 in 5, either way. And we checked websites, not workouts. Different gyms, not proven better ones. And no winner between our matchmakers.\n\nWhy does this matter beyond gyms? When a request gets specific, AI may name a different kind of business. A dentist for nervous patients. A law firm for one practice area. A med spa known for one treatment.\n\nSo say clearly what you offer, who it’s for, and what need it meets. Your business doesn’t have to be the biggest. But AI needs reliable information to understand why it could be the right fit.\n\nLocal AI Registry can help. The full study is on our research page. And our hero? Still nervous. But now, with a plan."
+      }
     },
     {
       "id": "LAIR-R-2026-010",
