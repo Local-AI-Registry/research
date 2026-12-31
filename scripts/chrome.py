@@ -1,9 +1,12 @@
 """Shared header and footer for every page on localairegistry.com/research.
 
-Change them here, then run:  python scripts/build_hub.py  (rebuilds the hub)
-and                          python scripts/chrome.py     (updates every study page)
+The menu and footer links come from the main site's homepage (scripts/site_menu.py copies
+them into site_menu.json before every publish). Only the Research links are set here.
+
+After a change, run:  python scripts/build_hub.py  (rebuilds the hub)
+and                   python scripts/chrome.py     (updates every study page)
 """
-import os, re, glob
+import os, re, glob, html, json
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CLAIM = "https://localairegistry.com/search"
 # Google Places API (New) browser key for the map's business search.
@@ -13,7 +16,6 @@ GOOGLE_PLACES_KEY = ""
 CONTACT = "https://localairegistry.com/signup/business/new"
 def _studies():
     """Study folders and short names, newest first, from studies.json (so new studies show in the header and footer)."""
-    import json
     try: data = json.load(open(os.path.join(ROOT, "studies.json")))["studies"]
     except Exception: return []
     out = [(st["url"].strip("/").split("/")[-1], st.get("short_title") or st["title"].split(":")[0], st.get("date", ""))
@@ -29,7 +31,12 @@ SOCIAL = [("LinkedIn", "https://www.linkedin.com/company/local-ai-registry"), ("
           ("Trustpilot", "https://www.trustpilot.com/review/localairegistry.com")]
 
 MAIN = "https://localairegistry.com"
-NAV = [("Platform", "/blueprint"), ("Solutions", "/solutions"), ("Customers", "/results"), ("Research", "/research"), ("Pricing", "/plan")]
+MENU = json.load(open(os.path.join(ROOT, "scripts", "site_menu.json"), encoding="utf-8"))
+def _a(label, url, attrs=""):
+    """A link. Ones that leave the main site open in a new tab, as they do on the homepage."""
+    away = "" if not url.startswith("http") or url.startswith(MAIN) else ' target="_blank" rel="noopener"'
+    text = html.escape(label).replace(" \u2197", "&nbsp;\u2197")
+    return f'<a{attrs} href="{html.escape(url)}"{away}>{text}</a>'
 MARK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 22 21h-6.2L12 13.6 8.2 21H2z" fill="#1F4FE0"/><path d="M12 2l2.7 5.1H9.3z" fill="#FF5A3C"/></svg>'
 ICONS = {
  "LinkedIn": "M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.064 2.064 0 1 1 0-4.128 2.064 2.064 0 0 1 0 4.128zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0z",
@@ -51,9 +58,9 @@ def header(base=""):
     """The main localairegistry.com header and menu, plus a slim Research bar. base = '' on the hub, '../' on a study page."""
     home = base or "./"
     cur = ' aria-current="page"'
-    nav = "".join(f'<a href="{MAIN}{h}"{cur if n == "Research" else ""}>{n}</a>' for n, h in NAV)
-    mnav = f'<a class="nx-g0" href="{MAIN}/">Home</a>' + "".join(f'<a class="nx-g0" href="{MAIN}{h}">{n}</a>' for n, h in NAV)
-    return (f'<div class="nx-top" role="banner"><div class="nx-xa"><a href="{MAIN}/guarantee"><b>90 DAYS</b>Named in AI in 90 days, or we keep working for free. See how&nbsp;›</a></div>'
+    nav = "".join(_a(n, u, cur if u == f"{MAIN}/research" else "") for n, u in MENU["nav"])
+    mnav = "".join(_a(n, u, ' class="nx-g0"') for n, u in [["Home", f"{MAIN}/"]] + MENU["nav"])
+    return (f'<div class="nx-top" role="banner"><div class="nx-xa"><a href="{MAIN}/guarantee"><b>90 DAYS</b>Named in AI in 90 days. Guaranteed. See&nbsp;how&nbsp;›</a></div>'
         f'<div class="nx-xh"><div class="nx-in"><a class="nx-brand" href="{MAIN}/">{MARK}Local AI Registry</a>'
         f'<nav class="nx-nav" aria-label="Main">{nav}</nav>'
         f'<div class="nx-r"><a class="nx-agi" href="{MAIN}/agents" title="For AI agents" aria-label="For AI agents">&gt;_</a><a class="nx-li" href="{MAIN}/login">Log in</a><a class="nx-xb nx-b" href="{MAIN}/start">Free AI audit<i>›</i></a></div>'
@@ -61,7 +68,7 @@ def header(base=""):
         f'<nav class="nx-sub" aria-label="Research"><div class="nx-in"><a class="nx-subh" href="{home}">Research</a><a href="{home}#library">Library</a><a href="{base}{LATEST}/">Latest study</a><a href="{home}#research-team">Team</a><a href="{base}{LATEST}/#cite">How to cite</a></div></nav></div>'
         f'<div class="nx-xm" role="dialog" aria-label="Menu"><div class="nx-x1"><a class="nx-brand" href="{MAIN}/">{MARK}Local AI Registry</a><button type="button" data-nxmenu aria-label="Close menu">×</button></div>'
         f'<nav class="nx-xmn" aria-label="Menu">{mnav}</nav>'
-        f'<div class="nx-xmf"><a class="nx-xb nx-b" href="{MAIN}/start">Get my free AI audit<i>›</i></a><div class="nx-xmb">{_soc()}<span><a href="{MAIN}/signup">Sign up</a><a href="{MAIN}/login">Log in&nbsp;→</a></span></div></div></div></div>')
+        f'<div class="nx-xmf"><a class="nx-xb nx-b" href="{MAIN}/start">Get my free AI audit<i>›</i></a><div class="nx-xmb">{_soc()}<span><a class="nx-agi" href="{MAIN}/agents" title="For AI agents" aria-label="For AI agents">&gt;_</a><a href="{MAIN}/start">Sign up</a><a href="{MAIN}/login">Log in&nbsp;→</a></span></div></div></div></div>')
 
 FOOT_JS = """<script>(function(){var m=document.querySelector('.nx-xm');[].forEach.call(document.querySelectorAll('[data-nxmenu]'),function(b){b.addEventListener('click',function(){m.classList.toggle('on');document.documentElement.classList.toggle('nx-lock')})});
 if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;document.documentElement.classList.add('nxfx');
@@ -71,19 +78,14 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInter
 def footer(base=""):
     home = base or "./"
     M = lambda pth: MAIN + pth
-    col = lambda title, links: f'<div><b>{title}</b>' + "".join(f'<a href="{h}">{n}</a>' for n, h in links) + '</div>'
+    group = lambda title, links: f'<b>{html.escape(title)}</b>' + "".join(_a(n, u) for n, u in links)
     research = ([("Library", f"{home}#library")] + [(nm, f"{base}{sl}/") for sl, nm, _ in STUDIES[:4]]
                 + [("Research team", f"{home}#research-team"), ("How to cite", f"{base}{LATEST}/#cite"), ("llms.txt", f"{base}llms.txt")])
-    cols = "".join([
-        col("Research", research),
-        col("Platform", [("The Blueprint", M("/blueprint")), ("AI monitoring", M("/blueprint/ai-monitoring")), ("Google profile", M("/blueprint/google-profile")), ("Reviews", M("/blueprint/reputation")), ("Directory listings", M("/blueprint/directory-listings")), ("Press releases", M("/blueprint/pr")), ("SEO", M("/blueprint/seo")), ("Website", M("/blueprint/web-management"))]),
-        col("Solutions", [("Local business owners", M("/solutions/owners")), ("Multi-location groups", M("/solutions/multi-location")), ("Teams and agencies", M("/solutions/teams")), ("By industry", M("/industries")), ("Free AI audit", M("/start")), ("Pricing", M("/plan")), ("The 90-day guarantee", M("/guarantee"))]),
-        col("Resources", [("Customers", M("/results")), ("Free tools", M("/tools")), ("Compare", M("/compare")), ("News", M("/news")), ("Changelog", M("/changelog"))]),
-        col("Company", [("About", M("/about")), ("Team", M("/about#team")), ("Careers", M("/about#careers")), ("Contact", M("/contact")), ("Log in", M("/login")), ("Sign up", M("/signup"))]),
-    ])
+    cols = f'<div>{group("Research", research)}</div>' + "".join(
+        "<div>" + "".join(group(g["title"], g["links"]) for g in column) + "</div>" for column in MENU["footer"])
     return (f'<div class="nx-foot">'
         f'<section class="nx-close"><div class="nx-in"><span class="nx-eb">The 90-day guarantee</span><h2 class="nx-h2">Put the research to work <br>for your&nbsp;business.</h2>'
-        f'<p class="nx-subp">Named in AI in 90 days. If not, we keep working for free until&nbsp;it&nbsp;happens.</p>'
+        f'<p class="nx-subp">Named in AI in 90 days.&nbsp;Guaranteed.</p>'
         f'<div class="nx-xbs"><a class="nx-xb nx-w" href="{M("/start")}">Get my free AI audit<i>›</i></a><a class="nx-xb nx-o" href="{M("/guarantee")}">How the guarantee works</a></div></div></section>'
         f'<footer class="nx-ft2"><div class="nx-in"><div class="nx-fcols">{cols}</div>'
         f'<div class="nx-fsoc">{_soc()}<a class="nx-agt" href="{M("/agents")}">/agents · for AI agents</a></div>'
@@ -135,7 +137,7 @@ html{scroll-padding-top:120px}
 .nx-g0:first-child{color:var(--nx-ink)!important}
 .nx-xmf{margin-top:auto;padding-top:28px}.nx-xmf .nx-xb{display:flex;justify-content:center;min-height:54px}
 .nx-xmb{display:flex;justify-content:space-between;align-items:center;margin-top:22px;padding-top:20px;border-top:1px solid var(--nx-line);gap:12px;flex-wrap:wrap}
-.nx-xmb span{display:flex;gap:18px;align-items:center}.nx-xmb span a{color:var(--nx-ink)!important;text-decoration:none}
+.nx-xmb span{display:flex;gap:18px;align-items:center}.nx-xmb span a:not(.nx-agi){color:var(--nx-ink)!important;text-decoration:none}
 .nx-soc{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
 .nx-soc a{display:grid;place-items:center;width:22px;height:22px;color:var(--nx-ink)}
 .nx-soc svg{width:20px;height:20px;fill:currentColor}
@@ -153,9 +155,10 @@ html{scroll-padding-top:120px}
 .nx-eb{font:600 11.5px/1 "Bricolage Grotesque",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#8C94A3;margin:0 0 18px;display:block}
 .nx-close .nx-eb{color:rgba(255,255,255,.6);margin-left:auto;margin-right:auto;width:fit-content}
 .nx-ft2{background:var(--nx-ink);color:rgba(255,255,255,.7);font-size:14px;padding:30px 0 40px;border-top:1px solid rgba(255,255,255,.08)}
-.nx-fcols{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px;padding:40px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.nx-fcols{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:24px;padding:40px 0;border-bottom:1px solid rgba(255,255,255,.08)}
 .nx-fcols b{display:block;color:#fff;font-weight:500;margin-bottom:14px;font-size:14px}
-.nx-fcols a{display:block;text-decoration:none;color:rgba(255,255,255,.62)!important;padding:4px 0;font-size:13.5px}
+.nx-fcols a+b{margin-top:22px}
+.nx-fcols a{display:block;text-wrap:balance;text-decoration:none;color:rgba(255,255,255,.62)!important;padding:4px 0;font-size:13.5px}
 .nx-fcols a:hover{color:#fff!important}
 .nx-fsoc{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;border-bottom:1px solid rgba(255,255,255,.08);flex-wrap:wrap}
 .nx-ft2 .nx-soc a{color:rgba(255,255,255,.7)}.nx-ft2 .nx-soc a:hover{color:#fff}
@@ -183,6 +186,8 @@ body{margin:0!important;padding-bottom:0!important}
 .nx-top,.nx-foot{margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw)}
 .nx-foot .nx-close,.nx-foot .nx-ft2{max-width:none!important;width:auto!important;margin:0!important}
 .nx-foot{margin-bottom:0!important}
+/* The headline statistics row must not stretch the intro past the edge of a phone. */
+header.hero{grid-template-columns:minmax(0,1fr)}
 """
 
 def apply_to_studies():

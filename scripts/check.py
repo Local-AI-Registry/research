@@ -18,6 +18,14 @@ for p in pages:
         if not os.path.exists(path): errors.append(f"{rel}: link to {u} points to a file that does not exist")
 for f in ["index.html", "sitemap.xml", "llms.txt", "studies.json", "404.html"]:
     if not os.path.exists(os.path.join(ROOT, f)): errors.append(f"missing {f}")
+# The hub and every study must carry the main site's whole menu and footer.
+menu = json.load(open(os.path.join(ROOT, "scripts", "site_menu.json"), encoding="utf-8"))
+menu_urls = {u for _, u in menu["nav"]} | {u for col in menu["footer"] for g in col for _, u in g["links"]}
+for p in pages:
+    rel = os.path.relpath(p, ROOT); s = open(p, encoding="utf-8").read()
+    if 'class="nx-top"' not in s: continue
+    for u in sorted(menu_urls):
+        if f'href="{html.escape(u)}"' not in s: errors.append(f"{rel}: the menu or footer is missing {u}, which the homepage has")
 # Every study must follow the established study template.
 data = json.load(open(os.path.join(ROOT, "studies.json")))
 for st in data["studies"]:
