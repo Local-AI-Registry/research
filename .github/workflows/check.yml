@@ -15,6 +15,7 @@ jobs:
           python-version: "3.12"
       - name: Build the site and check it
         run: |
+          python scripts/site_menu.py
           python scripts/build_hub.py
           python scripts/site_files.py
           python scripts/chrome.py

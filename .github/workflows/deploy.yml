@@ -33,6 +33,7 @@ jobs:
       - name: Build and check
         run: |
           python scripts/merge_studies.py
+          python scripts/site_menu.py
           python scripts/build_hub.py
           python scripts/site_files.py
           python scripts/chrome.py
